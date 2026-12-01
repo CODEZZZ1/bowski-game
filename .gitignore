@@ -1,0 +1,7 @@
+# Rojo build output
+build/
+*.rbxl
+*.rbxlx
+
+# OS / editor junk
+.DS_Store
