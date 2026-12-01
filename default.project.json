@@ -155,6 +155,145 @@
           "TopSurface": "Smooth"
         }
       },
+      "ArenaSpawns": {
+        "$className": "Folder",
+        "Spawn1": {
+          "$className": "SpawnLocation",
+          "$properties": {
+            "Anchored": true,
+            "BottomSurface": "Smooth",
+            "CFrame": [30.0, 0.5, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "Color": {"Color3uint8": [80, 200, 60]},
+            "Duration": 0.0,
+            "Material": "SmoothPlastic",
+            "Neutral": true,
+            "Size": [6.0, 1.0, 6.0],
+            "TopSurface": "Smooth"
+          }
+        },
+        "Spawn2": {
+          "$className": "SpawnLocation",
+          "$properties": {
+            "Anchored": true,
+            "BottomSurface": "Smooth",
+            "CFrame": [21.213, 0.5, 21.213, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "Color": {"Color3uint8": [80, 200, 60]},
+            "Duration": 0.0,
+            "Material": "SmoothPlastic",
+            "Neutral": true,
+            "Size": [6.0, 1.0, 6.0],
+            "TopSurface": "Smooth"
+          }
+        },
+        "Spawn3": {
+          "$className": "SpawnLocation",
+          "$properties": {
+            "Anchored": true,
+            "BottomSurface": "Smooth",
+            "CFrame": [0.0, 0.5, 30.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "Color": {"Color3uint8": [80, 200, 60]},
+            "Duration": 0.0,
+            "Material": "SmoothPlastic",
+            "Neutral": true,
+            "Size": [6.0, 1.0, 6.0],
+            "TopSurface": "Smooth"
+          }
+        },
+        "Spawn4": {
+          "$className": "SpawnLocation",
+          "$properties": {
+            "Anchored": true,
+            "BottomSurface": "Smooth",
+            "CFrame": [-21.213, 0.5, 21.213, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "Color": {"Color3uint8": [80, 200, 60]},
+            "Duration": 0.0,
+            "Material": "SmoothPlastic",
+            "Neutral": true,
+            "Size": [6.0, 1.0, 6.0],
+            "TopSurface": "Smooth"
+          }
+        },
+        "Spawn5": {
+          "$className": "SpawnLocation",
+          "$properties": {
+            "Anchored": true,
+            "BottomSurface": "Smooth",
+            "CFrame": [-30.0, 0.5, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "Color": {"Color3uint8": [80, 200, 60]},
+            "Duration": 0.0,
+            "Material": "SmoothPlastic",
+            "Neutral": true,
+            "Size": [6.0, 1.0, 6.0],
+            "TopSurface": "Smooth"
+          }
+        },
+        "Spawn6": {
+          "$className": "SpawnLocation",
+          "$properties": {
+            "Anchored": true,
+            "BottomSurface": "Smooth",
+            "CFrame": [-21.213, 0.5, -21.213, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "Color": {"Color3uint8": [80, 200, 60]},
+            "Duration": 0.0,
+            "Material": "SmoothPlastic",
+            "Neutral": true,
+            "Size": [6.0, 1.0, 6.0],
+            "TopSurface": "Smooth"
+          }
+        },
+        "Spawn7": {
+          "$className": "SpawnLocation",
+          "$properties": {
+            "Anchored": true,
+            "BottomSurface": "Smooth",
+            "CFrame": [0.0, 0.5, -30.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "Color": {"Color3uint8": [80, 200, 60]},
+            "Duration": 0.0,
+            "Material": "SmoothPlastic",
+            "Neutral": true,
+            "Size": [6.0, 1.0, 6.0],
+            "TopSurface": "Smooth"
+          }
+        },
+        "Spawn8": {
+          "$className": "SpawnLocation",
+          "$properties": {
+            "Anchored": true,
+            "BottomSurface": "Smooth",
+            "CFrame": [21.213, 0.5, -21.213, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "Color": {"Color3uint8": [80, 200, 60]},
+            "Duration": 0.0,
+            "Material": "SmoothPlastic",
+            "Neutral": true,
+            "Size": [6.0, 1.0, 6.0],
+            "TopSurface": "Smooth"
+          }
+        }
+      },
+      "Platform": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "BottomSurface": "Smooth",
+          "CFrame": [0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+          "Color": {"Color3uint8": [245, 205, 48]},
+          "Material": "SmoothPlastic",
+          "Size": [24.0, 2.0, 24.0],
+          "TopSurface": "Smooth"
+        }
+      },
+      "Slide": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "BottomSurface": "Smooth",
+          "CFrame": [0.0, 1.0, -17.9, 1.0, 0.0, 0.0, 0.0, 0.986, 0.1668, 0.0, -0.1668, 0.986],
+          "Color": {"Color3uint8": [200, 60, 60]},
+          "Material": "SmoothPlastic",
+          "Size": [6.0, 1.0, 12.0],
+          "TopSurface": "Smooth"
+        }
+      },
       "$properties": {
         "ExplorerIconContent": {
           "Content": "None"
