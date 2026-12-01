@@ -1,1 +1,225 @@
-{"name":"bowski-game","tree":{"$className":"DataModel","ReplicatedStorage":{"$className":"ReplicatedStorage","Shared":{"$path":"src/shared"}},"ServerScriptService":{"$className":"ServerScriptService","Main":{"$path":"src/server"}},"StarterPlayer":{"$className":"StarterPlayer","StarterPlayerScripts":{"$className":"StarterPlayerScripts","Client":{"$path":"src/client"}}},"Workspace":{"$className":"Workspace","Baseplate":{"$className":"Part","$properties":{"Anchored":true,"CFrame":[0,-0.5,0,1,0,0,0,1,0,0,0,1],"Color":[0.325,0.596,0.298],"Material":"Grass","Size":[512,1,512]}},"SpawnLocation":{"$className":"SpawnLocation","$properties":{"Anchored":true,"CFrame":[0,0.5,0,1,0,0,0,1,0,0,0,1],"Color":[0.05,0.35,0.9],"Material":"SmoothPlastic","Size":[12,1,12]}}}}}
+{
+  "name": "bowski-game",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$properties": {
+          "ExplorerIconContent": {
+            "Content": "None"
+          },
+          "SerializedOverrides": {
+            "BinaryString": ""
+          }
+        },
+        "$path": "src/shared"
+      },
+      "$properties": {
+        "SerializedOverrides": {
+          "BinaryString": ""
+        }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Main": {
+        "$properties": {
+          "ExplorerIconContent": {
+            "Content": "None"
+          },
+          "SerializedOverrides": {
+            "BinaryString": ""
+          }
+        },
+        "$path": "src/server"
+      },
+      "$properties": {
+        "SerializedOverrides": {
+          "BinaryString": ""
+        }
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$properties": {
+            "ExplorerIconContent": {
+              "Content": "None"
+            },
+            "SerializedOverrides": {
+              "BinaryString": ""
+            }
+          },
+          "$path": "src/client"
+        },
+        "$properties": {
+          "SerializedOverrides": {
+            "BinaryString": ""
+          }
+        }
+      },
+      "$properties": {
+        "AvatarJointUpgrade": "Enabled",
+        "CameraMaxZoomDistance": 128.0,
+        "CharacterBreakJointsOnDeath": false,
+        "CharacterUseJumpPower": false,
+        "SerializedOverrides": {
+          "BinaryString": ""
+        },
+        "UseImprovedCharacterEvents": {
+          "Enum": 0
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "BottomSurface": "Smooth",
+          "CFrame": [
+            0.0,
+            -0.5,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Color": {
+            "Color3uint8": [
+              82,
+              151,
+              75
+            ]
+          },
+          "FormFactor": "Symmetric",
+          "Locked": true,
+          "Material": "Grass",
+          "SerializedOverrides": {
+            "BinaryString": ""
+          },
+          "Size": [
+            512.0,
+            1.0,
+            512.0
+          ],
+          "TopSurface": "Smooth"
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "BottomSurface": "Smooth",
+          "CFrame": [
+            0.0,
+            0.5,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Color": {
+            "Color3uint8": [
+              12,
+              89,
+              229
+            ]
+          },
+          "Duration": 0.0,
+          "Material": "SmoothPlastic",
+          "SerializedOverrides": {
+            "BinaryString": ""
+          },
+          "Size": [
+            12.0,
+            1.0,
+            12.0
+          ],
+          "TopSurface": "Smooth"
+        }
+      },
+      "$properties": {
+        "ExplorerIconContent": {
+          "Content": "None"
+        },
+        "InputSinkEnabled": {
+          "Enum": 0
+        },
+        "NextGenerationPhysicsSolver": {
+          "Enum": 0
+        },
+        "ParticlesUseDynamicWind": {
+          "Enum": 0
+        },
+        "PlayerCharacterDestroyBehavior": "Enabled",
+        "PlayerScriptsUseInputActionSystem": "Enabled",
+        "ReplicationFrequency": {
+          "Enum": 0
+        },
+        "ReplicationThroughput": {
+          "Enum": 0
+        },
+        "SerializedOverrides": {
+          "BinaryString": ""
+        },
+        "SignalBehavior": "Deferred",
+        "SlimNormalizationData": {
+          "SharedString": ""
+        },
+        "StreamOutBehavior": "Opportunistic",
+        "StreamingEnabled": true,
+        "StreamingIntegrityMode": "PauseOutsideLoadedArea",
+        "WorldPivotData": {
+          "OptionalCFrame": {
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "orientation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        }
+      },
+      "$path": "src/workspace"
+    }
+  },
+  "syncbackRules": {
+    "ignoreTrees": [
+      "Workspace/Camera",
+      "Workspace/Terrain"
+    ]
+  }
+}

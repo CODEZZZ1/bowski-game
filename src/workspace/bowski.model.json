@@ -1,0 +1,41 @@
+{
+  "className": "Model",
+  "children": [
+    {
+      "className": "MeshPart",
+      "properties": {
+        "Anchored": false,
+        "CFrame": [
+          3.118135452270508,
+          35.000003814697266,
+          69.07433319091797,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "Color": {
+          "Color3uint8": [
+            163,
+            162,
+            165
+          ]
+        },
+        "Material": "Plastic",
+        "MeshId": "rbxassetid://88398099823728",
+        "Size": [
+          84.06828308105469,
+          68.0,
+          137.06358337402344
+        ]
+      },
+      "name": "default"
+    }
+  ],
+  "properties": {}
+}
