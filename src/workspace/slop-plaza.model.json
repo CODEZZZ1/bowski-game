@@ -1,0 +1,1462 @@
+{
+ "className": "Model",
+ "children": [
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -14,
+     1,
+     -10,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      245,
+      205,
+      48
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     6,
+     2,
+     2
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ShopCounter"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -16.8,
+     2.5,
+     -10,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      200,
+      60,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.5,
+     5,
+     0.5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ShopPostL"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -11.2,
+     2.5,
+     -10,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      200,
+      60,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.5,
+     5,
+     0.5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ShopPostR"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -14,
+     5.25,
+     -10,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      200,
+      60,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     8,
+     0.5,
+     4
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ShopRoof"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -14,
+     3.8,
+     -11.6,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      255,
+      255
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     6,
+     2,
+     0.5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ShopSign",
+   "children": [
+    {
+     "className": "BillboardGui",
+     "properties": {
+      "Size": {
+       "UDim2": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ]
+      },
+      "AlwaysOnTop": true,
+      "StudsOffsetWorldSpace": [
+       0,
+       0,
+       0
+      ]
+     },
+     "name": "SignGui",
+     "children": [
+      {
+       "className": "TextLabel",
+       "properties": {
+        "Size": {
+         "UDim2": [
+          [
+           1,
+           0
+          ],
+          [
+           1,
+           0
+          ]
+         ]
+        },
+        "BackgroundTransparency": 1,
+        "Text": "SLOP SHOP",
+        "TextScaled": true,
+        "TextColor3": {
+         "Color3": [
+          0.9607843137254902,
+          0.803921568627451,
+          0.18823529411764706
+         ]
+        },
+        "Font": "GothamBold"
+       },
+       "name": "SignText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     16,
+     0.5,
+     10,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      200,
+      60,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     3,
+     1,
+     3
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BarberChairSeat"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     16,
+     1.75,
+     11.6,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      200,
+      60,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     3,
+     2.5,
+     0.5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BarberChairBack"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     13.5,
+     0.6,
+     8,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      200,
+      60,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.8,
+     1.2,
+     0.8
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BarberPole1"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     13.5,
+     1.8,
+     8,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      255,
+      255
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.8,
+     1.2,
+     0.8
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BarberPole2"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     13.5,
+     3.0,
+     8,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      200,
+      60,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.8,
+     1.2,
+     0.8
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BarberPole3"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     19.5,
+     1,
+     8,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      255,
+      255
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     4,
+     2,
+     2
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BarberCounter"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     16,
+     4.2,
+     6.6,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      255,
+      255
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     7,
+     2,
+     0.5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BarberSign",
+   "children": [
+    {
+     "className": "BillboardGui",
+     "properties": {
+      "Size": {
+       "UDim2": [
+        [
+         9,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ]
+      },
+      "AlwaysOnTop": true,
+      "StudsOffsetWorldSpace": [
+       0,
+       0,
+       0
+      ]
+     },
+     "name": "SignGui",
+     "children": [
+      {
+       "className": "TextLabel",
+       "properties": {
+        "Size": {
+         "UDim2": [
+          [
+           1,
+           0
+          ],
+          [
+           1,
+           0
+          ]
+         ]
+        },
+        "BackgroundTransparency": 1,
+        "Text": "NOSE GUY'S BARBER SHOP",
+        "TextScaled": true,
+        "TextColor3": {
+         "Color3": [
+          0.7843137254901961,
+          0.23529411764705882,
+          0.23529411764705882
+         ]
+        },
+        "Font": "GothamBold"
+       },
+       "name": "SignText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -16,
+     0.25,
+     14,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      60,
+      140,
+      255
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     12,
+     0.5,
+     12
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "Pond"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -17,
+     0.9,
+     13,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      245,
+      205,
+      48
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     1.6,
+     1.6,
+     1.6
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "PondDuck1"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -17,
+     0.9,
+     11.9,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      140,
+      0
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.7,
+     0.6,
+     0.7
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "PondDuck1Beak"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -14.5,
+     0.9,
+     15,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      245,
+      205,
+      48
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     1.6,
+     1.6,
+     1.6
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "PondDuck2"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -14.5,
+     0.9,
+     13.9,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      140,
+      0
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.7,
+     0.6,
+     0.7
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "PondDuck2Beak"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     10,
+     0.1,
+     -16,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      245,
+      205,
+      48
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     6,
+     0.2,
+     6
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "PhotoPad"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     18,
+     2,
+     -12,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      80,
+      200,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     5,
+     1,
+     5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ObbyStep1"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     22,
+     4,
+     -16,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      80,
+      200,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     5,
+     1,
+     5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ObbyStep2"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     18,
+     6,
+     -18,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      245,
+      205,
+      48
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     5,
+     1,
+     5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ObbyTop"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -18,
+     2,
+     -2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      245,
+      205,
+      48
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     4,
+     4,
+     4
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "GiantDuckBody"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -18,
+     2.2,
+     -4.2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      140,
+      0
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     1.4,
+     1,
+     1.4
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "GiantDuckBeak"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -19,
+     3,
+     -3.8,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      30,
+      30,
+      30
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "GiantDuckEyeL"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -17,
+     3,
+     -3.8,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      30,
+      30,
+      30
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "GiantDuckEyeR"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     18,
+     0.5,
+     -6,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      255,
+      255
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     3,
+     1,
+     3
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ToiletSeat"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     18,
+     1.5,
+     -8,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      255,
+      255,
+      255
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     3,
+     2,
+     1
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "ToiletTank"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -8,
+     0.4,
+     16,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      150,
+      100,
+      50
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     4,
+     0.8,
+     4
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BurgerBunBottom"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -8,
+     1.1,
+     16,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      90,
+      60,
+      30
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     4,
+     0.6,
+     4
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BurgerPatty"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -8,
+     1.6,
+     16,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      80,
+      200,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     4.4,
+     0.4,
+     4.4
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BurgerLettuce"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -8,
+     1.95,
+     16,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      245,
+      205,
+      48
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     4.2,
+     0.3,
+     4.2
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BurgerCheese"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -8,
+     2.6,
+     16,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      150,
+      100,
+      50
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     4,
+     1,
+     4
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "BurgerBunTop"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -6,
+     1,
+     -14,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      150,
+      100,
+      50
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     2,
+     2,
+     2
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "Crate1"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     6,
+     1,
+     20,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      150,
+      100,
+      50
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     2,
+     2,
+     2
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "Crate2"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -20,
+     1,
+     4,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      150,
+      100,
+      50
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     2,
+     2,
+     2
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   },
+   "name": "Crate3"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     6,
+     1,
+     18,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      200,
+      60,
+      60
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     2,
+     2,
+     2
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "BeachBall1"
+  },
+  {
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "CFrame": [
+     -2,
+     1,
+     20,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": {
+     "Color3uint8": [
+      60,
+      140,
+      255
+     ]
+    },
+    "Material": "SmoothPlastic",
+    "Size": [
+     2,
+     2,
+     2
+    ],
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Shape": "Ball"
+   },
+   "name": "BeachBall2"
+  }
+ ],
+ "properties": {}
+}
